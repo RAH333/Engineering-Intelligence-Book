@@ -8,7 +8,7 @@
 **Repository:** [github repo link](https://github.com/RAH333/Engineering-Intelligence-Book)
 
 ---
-[Cover Page]()
+[Cover Page](assets/book-cover.jpg)
 ## Book Overview
 Teaching an artificial intelligence agent to design load-bearing mechanical structures requires far more than conversational fluency—it demands **verifiable physical reasoning**. This book bridges computational mechanical engineering (`CadQuery`, `FreeCAD`, `Gmsh`, `CalculiX`) and frontier AI post-training (`SFT`, `RLHF/DPO`, `RLVR`, `GRPO`, and `Process Reward Models`).
 
