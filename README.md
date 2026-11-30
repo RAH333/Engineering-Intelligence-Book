@@ -5,7 +5,7 @@
 
 **Author:** Rahul Saini  
 **Edition:** First Edition (2026)  
-**Repository:** [://github.com](https://://github.com)
+**Repository:** [://github.com](https://github.com/RAH333/Engineering-Intelligence-Book/tree/main)
 
 ---
 
