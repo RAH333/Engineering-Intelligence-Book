@@ -12,6 +12,8 @@
 ## Book Overview
 Teaching an artificial intelligence agent to design load-bearing mechanical structures requires far more than conversational fluency—it demands **verifiable physical reasoning**. This book bridges computational mechanical engineering (`CadQuery`, `FreeCAD`, `Gmsh`, `CalculiX`) and frontier AI post-training (`SFT`, `RLHF/DPO`, `RLVR`, `GRPO`, and `Process Reward Models`).
 
+[](https://youtu.be/1x3xHfvZR3Y?si=GrDEVI71Zu0Ee0_3)
+
 ## Complete 9-Chapter Curriculum
 1. **Chapter 1: Foundations of Engineering AI Agents** — Moving from text chatbots to closed-loop simulation agents and preventing reward hacking.
 2. **Chapter 2: The Five-Stage Lifecycle of Training Frontier Engineering Models** — Pre-training, SFT trajectory cloning, RLHF/DPO, RLVR, and test-time compute scaling.
